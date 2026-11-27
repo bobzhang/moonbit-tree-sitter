@@ -1,3 +1,16 @@
+# Deprecated fork
+
+This repository (`bobzhang/moonbit-tree-sitter`) is deprecated and archived. It is no longer maintained.
+
+- For the pure MoonBit Tree-sitter port, use [moonbit-community/treesitter](https://github.com/moonbit-community/treesitter).
+- For the maintained C bindings that this repository was forked from, use [moonbitlang/moonbit-tree-sitter](https://github.com/moonbitlang/moonbit-tree-sitter).
+
+The pure MoonBit port is a separate implementation; consult its documentation when migrating. This deprecation applies only to this GitHub fork, not to upstream `tonyfettes/*` packages on Mooncakes.
+
+The original README is retained below for historical reference.
+
+---
+
 # `tonyfettes/tree_sitter`
 
 This is a MoonBit binding to the
